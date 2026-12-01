@@ -1,0 +1,4 @@
+[
+  {"id":"reel-001","type":"reel","url":"https://example.com/your-original-video.mp4","caption":"Your original story. #Example","approved":false},
+  {"id":"photo-001","type":"photo","url":"https://example.com/your-original-image.jpg","caption":"Your sourced update. #Example","approved":false}
+]

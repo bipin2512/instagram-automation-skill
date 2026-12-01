@@ -1,0 +1,20 @@
+---
+name: instagram-automation-skill
+description: Configure, validate and troubleshoot authorized Instagram photo and Reel publishing using official Meta APIs and GitHub Actions; plan original content and guide nontechnical users in English or Hinglish.
+---
+# Instagram Automation Skill v1.0
+Project credit: Bisastickverse. MIT licensed.
+
+## Operating procedure
+1. Identify the account owner, exact target handle, niche, language, timezone, existing content and posting preference. Reuse known details. Review profile screenshots or authorized insights; distinguish evidence from assumptions. Never request passwords or tokens in chat.
+2. Inspect the available GitHub connector and repository permissions. Use an explicitly approved repository. If creating a new repository is unavailable, guide the user once. Avoid modifying unrelated files. Read existing workflow and state files before editing; preserve history and prevent overlapping scheduled publishers.
+3. Choose exactly one official Meta login path based on the token actually obtained. See [setup](docs/QUICKSTART.en.md). Instagram Login uses graph.instagram.com; Facebook Login uses graph.facebook.com with linked Page and authorized token. System User tokens require assigned assets; some setups require an authorized Page token. Do not assume a valid token is sufficient. Confirm current API version and permissions in official Meta docs; never guess.
+4. Configure exact names in GitHub Actions settings. Secrets: IG_USER_ID and IG_ACCESS_TOKEN. Variables: IG_API_MODE, IG_API_VERSION, IG_EXPECTED_USERNAME, ENABLE_PUBLISHING (false initially). Never read, print, store or commit token values. If user exposes a token, tell them to revoke and rotate it. Keep credentials in their own account.
+5. Plan original content: propose 30 distinct ideas, scripts with hook/story/takeaway, scene briefs, captions, a few relevant hashtags, and a posting calendar. Verify dated factual and financial claims from primary sources. Do not invent prices, news or performance. Use owned/licensed visuals and audio. This package does not itself generate videos or scrape feeds; use available generation tools or user-provided media, and confirm public HTTPS direct media URLs. Never claim media has been generated if only scripts exist.
+6. Deploy templates and scripts, run offline tests, and preview approved queue items. Use the [workflow chart](docs/WORKFLOW.md). A preview does not prove API access. Keep publishing off until the user explicitly authorizes real posts. If the connector cannot run actions or set secrets, state this and provide precise UI steps, one at a time.
+7. Run Verify Instagram connection. Confirm exact username and quota endpoint. Read the latest error before suggesting changes; [troubleshooting](docs/TROUBLESHOOTING.md). A green verification is not a successful upload. Ask only for redacted error lines or screenshots. Never switch API hosts blindly.
+8. With user authorization, enable live publishing and manually test one approved item. Confirm returned media ID, ledger record and visible Instagram post when available. Then scheduled runs can pick next approved item. Pending ledger entries block further publishing: reconcile on Instagram and Meta before any retry. Do not reset state casually.
+9. Report status in stages: code deployed, offline tests passed, account verified, live post confirmed, schedule active. Never claim full automation without evidence. Review insights weekly if provided and adapt future content. No fake engagement, bulk DMs, scraping, credential bypass or guaranteed growth.
+
+## Reuse and limitations
+Upload this file to a compatible skill host or attach it to a ChatGPT conversation/project as instructions. Native installation and connectors depend on the host and plan. Files are not a connector or authorization grant. Use official authentication screens. The public starter is intentionally account-neutral and does not include any real account IDs or tokens. See [security](SECURITY.md).
